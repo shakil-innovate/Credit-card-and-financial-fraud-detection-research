@@ -1,0 +1,13 @@
+Changes from the author's notebook
+
+1. Data loading: read creditcard.csv from Google Drive, then data = df
+   (author: data/creditcard.csv).
+2. Added rf_scores = rf_model.predict_proba(X_test)[:, 1]
+   (used by the ensemble but never defined in the author's code).
+3. PR curve cell: AUC now uses sklearn auc(recall, precision) instead of
+   np.trapz; F1 search uses precision[:-1] and recall[:-1].
+4. Added a %pip install cell for the required packages.
+
+Note: the Drive, data, pip and rf_scores cells sit at the bottom of the
+notebook but were run out of order. Move the first three to the top and
+rf_scores above the weighted-averaging cell before using "Run all".
