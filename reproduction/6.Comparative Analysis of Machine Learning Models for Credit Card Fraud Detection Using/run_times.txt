@@ -1,0 +1,7 @@
+DT: 1min 17s (wall time)
+RF: 13min 42s (wall time)
+SVM: 12min 26s (wall time)
+XGBoost: 9.89 s (wall time)
+CatBoost: 27.3 s (wall time)
+LR: 6.58 s (wall time)
+Stacking: 19min 14s (wall time)

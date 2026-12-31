@@ -1,0 +1,7 @@
+DT: accuracy=99.95 precision=89.89 recall=81.63 f1=85.56 auc=90.80
+RF: accuracy=99.96 precision=97.50 recall=79.59 f1=87.64 auc=97.77
+SVM: accuracy=99.94 precision=97.01 recall=66.33 f1=78.79 auc=95.13
+XGBoost: accuracy=99.96 precision=98.73 recall=79.59 f1=88.14 auc=98.32
+CatBoost: accuracy=99.96 precision=97.53 recall=80.61 f1=88.27 auc=98.14
+LR: accuracy=99.92 precision=88.06 recall=60.20 f1=71.52 auc=97.01
+Stacking: accuracy=99.97 precision=98.77 recall=81.63 f1=89.39 auc=90.82
