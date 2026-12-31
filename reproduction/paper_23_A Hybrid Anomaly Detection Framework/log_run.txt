@@ -1,0 +1,11 @@
+Run log (XRAI reproduction)
+
+Data load and preprocessing : completed
+XGBoost                     : completed  TP=108 FP=9    FN=12
+Random Forest               : completed  F1=0.9091
+Autoencoder                 : saved log stops at epoch 33 of 50;
+                              later cells ran and gave F1=0.5725
+Isolation Forest            : completed  TP=114 FP=5833 FN=6
+Weighted ensemble           : completed  TP=107 FP=8    FN=13
+Weight search               : completed  TP=109 FP=8    FN=11
+ROC / PR plots              : completed  AUC=0.9874

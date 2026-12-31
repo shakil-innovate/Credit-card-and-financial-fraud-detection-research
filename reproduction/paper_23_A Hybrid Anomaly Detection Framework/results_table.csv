@@ -1,0 +1,22 @@
+Model,Metric,Author,Mine,Difference (Mine-Author)
+XGBoost,Precision,0.9407,0.9231,-0.0176
+XGBoost,Recall,0.9250,0.9000,-0.0250
+XGBoost,F1,0.9328,0.9114,-0.0214
+Random Forest,Precision,0.9459,0.9459,0.0000
+Random Forest,Recall,0.8750,0.8750,0.0000
+Random Forest,F1,0.9091,0.9091,0.0000
+Autoencoder,Precision,0.5847,0.5407,-0.0440
+Autoencoder,Recall,0.5750,0.6083,0.0333
+Autoencoder,F1,0.5798,0.5725,-0.0073
+Isolation Forest,Precision,0.0192,0.0192,0.0000
+Isolation Forest,Recall,0.9500,0.9500,0.0000
+Isolation Forest,F1,0.0376,0.0376,0.0000
+Weighted ensemble,Precision,0.9487,0.9304,-0.0183
+Weighted ensemble,Recall,0.9250,0.8917,-0.0333
+Weighted ensemble,F1,0.9367,0.9106,-0.0261
+Weighted ensemble,MCC,0.9367,0.9107,-0.0260
+Best-weight ensemble,Precision,0.9569,0.9316,-0.0253
+Best-weight ensemble,Recall,0.9250,0.9083,-0.0167
+Best-weight ensemble,F1,0.9407,0.9198,-0.0209
+Best-weight ensemble,MCC,0.9407,0.9198,-0.0209
+AUC (as coded: autoencoder scores only),AUC,0.9885,0.9874,-0.0011

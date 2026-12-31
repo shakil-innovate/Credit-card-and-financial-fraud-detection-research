@@ -1,0 +1,16 @@
+XRAI reproduction - environment (read from saved notebook outputs)
+
+Item              Mine (Colab)      Author
+Platform          Google Colab      Anaconda (local)
+Accelerator       T4 GPU, high RAM  not recorded
+Python            3.13              3.12
+NumPy             2.4.6             1.26.4
+pandas            2.2.3             see notebook
+scikit-learn      1.6.1             1.6.1
+XGBoost           3.4.1             2.1.4
+TensorFlow        2.22.0            2.18.0
+imbalanced-learn  0.14.2            not checked
+matplotlib        3.10.0            not checked
+seaborn           0.13.2            not checked
+
+Dataset: Kaggle creditcard.csv (284,807 rows, 492 frauds)

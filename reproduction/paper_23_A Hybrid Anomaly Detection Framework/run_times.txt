@@ -1,0 +1,7 @@
+Run times
+
+Random Forest (cells 11-12): at least 6 min (my observation during the run)
+Autoencoder: epochs 1-33 in the saved log add up to 805 s (about 13.4 min),
+             usually about 24 s per epoch
+Autoencoder, 50 epochs: about 20 min (estimate, not measured)
+All other cells: not recorded
