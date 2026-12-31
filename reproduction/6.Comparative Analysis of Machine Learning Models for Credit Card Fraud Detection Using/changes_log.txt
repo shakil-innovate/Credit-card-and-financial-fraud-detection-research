@@ -1,0 +1,12 @@
+CHANGES FROM THE AUTHOR'S NOTEBOOK
+1. Added a pip install cell and a scikit-learn version check.
+2. Logistic Regression (single and stacking cells): replaced penalty='l2', C=1.0 with l1_ratio=0.0, alpha=1.0 (scikit-learn 1.10).
+
+STATUS
+Run by us: DT, RF, SVM, XGBoost, CatBoost, LR, Stacking.
+Not yet run by us: Voting, Subspace, Bagging, cross-validation t-tests.
+
+OBSERVATIONS
+- Same as the paper's F1: DT, SVM, LR.
+- Higher than the paper's F1: RF, XGBoost, CatBoost, Stacking. Likely cause (not tested): newer library versions.
+- Paper lists DT accuracy 99.93; the author's saved output and our run give 99.95.
